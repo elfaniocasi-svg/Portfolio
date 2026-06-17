@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elfanio Casimiro | E-Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Elfanio<span>.Casimiro</span></div>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#ue">Compétences</a></li>
+            <li><a href="#sae">Projets (SAÉ)</a></li>
+            <li><a href="#cv">Mon CV</a></li>
+        </ul>
+    </nav>
+
+    <header id="accueil">
+        <div class="hero-inner">
+            <span class="eyebrow">B.U.T. RÉSEAUX & TÉLÉCOMS</span>
+            <h1>
+                Construire des réseaux<br>
+                <span class="line2">sûrs et performants</span>
+            </h1>
+        
+            <div class="cta-row">
+                <a href="#sae" class="btn btn-primary">Découvrir mes projets</a>
+                <a href="https://github.com/elfaniocasi-svg" target="_blank" class="btn btn-ghost">Mon GitHub</a>
+                
+            </div>
+        </div>
+    </header>
+
+    <section id="ue" class="section">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">Référentiel National</div>
+                <h2 class="section-title">Compétences & Apprentissages</h2>
+            </div>
+
+            <div class="ue-grid">
+                <div class="ue-card">
+                    <div class="card-head">
+                        <div class="card-icon">⚡</div>
+                        <h3>Administrer les réseaux et l'Internet</h3>
+                    </div>
+                    <div class="card-label">Composantes Essentielles</div>
+                    <p class="ce-row"><b>CE1.01</b> Identifier et déployer les solutions réseau les plus pertinentes</p>
+                    <p class="ce-row"><b>CE1.02</b> Appliquer les bonnes pratiques de sécurisation des infrastructures</p>
+                    <p class="ce-row"><b>CE1.03</b> Diagnostiquer et corriger méthodiquement les incidents réseau</p>
+                    <div class="card-label">Modules Associés</div>
+                    <div class="tags">
+                        <span class="tag">R1.01</span><span class="tag">R1.03</span><span class="tag">R2.01</span><span class="tag">R2.02</span>
+                    </div>
+                </div>
+
+                <div class="ue-card">
+                    <div class="card-head">
+                        <div class="card-icon">📡</div>
+                        <h3>Connecter les entreprises et les usagers</h3>
+                    </div>
+                    <div class="card-label">Composantes Essentielles</div>
+                    <p class="ce-row"><b>CE2.01</b> Interagir efficacement avec les clients et les différents intervenants</p>
+                    <p class="ce-row"><b>CE2.02</b> Mener une analyse technique structurée et méthodique</p>
+                    <p class="ce-row"><b>CE2.03</b> Sélectionner les technologies de transmission adaptées au contexte</p>
+                    <div class="card-label">Modules Associés</div>
+                    <div class="tags">
+                        <span class="tag">R1.04</span><span class="tag">R1.05</span><span class="tag">R2.04</span><span class="tag">R2.05</span><span class="tag">R2.06</span>
+                    </div>
+                </div>
+
+                <div class="ue-card">
+                    <div class="card-head">
+                        <div class="card-icon">💻</div>
+                        <h3>Créer des outils et applications informatiques</h3>
+                    </div>
+                    <div class="card-label">Composantes Essentielles</div>
+                    <p class="ce-row"><b>CE3.02</b> Rédiger une documentation claire et exploitable du travail produit</p>
+                    <p class="ce-row"><b>CE3.04</b> Sélectionner les environnements et outils de développement adéquats</p>
+                    <p class="ce-row"><b>CE3.05</b> Intégrer la sécurité applicative dès la conception du projet</p>
+                    <div class="card-label">Modules Associés</div>
+                    <div class="tags">
+                        <span class="tag">R1.07</span><span class="tag">R1.08</span><span class="tag">R1.09</span><span class="tag">R2.07</span><span class="tag">R2.08</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sae" class="section alt-bg">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">Projets Universitaires</div>
+                <h2 class="section-title">Parcours des SAÉ</h2>
+                <div class="filter-bar">
+                    <button class="tab active" onclick="filterSae('all')">Toutes les SAÉ</button>
+                    <button class="tab" onclick="filterSae('s1')">Semestre 1</button>
+                    <button class="tab" onclick="filterSae('s2')">Semestre 2</button>
+                </div>
+            </div>
+
+            <div class="sae-grid">
+                <div class="sae-card target-s1" onclick="openSaeModal('sae101')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 1</span><span class="topic-badge">Cyber</span></div>
+                    <h3>SAÉ 1.01 — Hygiène & Cybersécurité</h3>
+                    <p class="sae-desc">Étude du cadre légal du RGPD et compréhension des vecteurs d'attaque malware.</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+
+                <div class="sae-card target-s1" onclick="openSaeModal('sae102')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 1</span><span class="topic-badge">Réseau</span></div>
+                    <h3>SAÉ 1.02 — Initiation aux réseaux</h3>
+                    <p class="sae-desc">Conception et déploiement d'une topologie réseau simulée sur EVE-NG.</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+
+                <div class="sae-card target-s1" onclick="openSaeModal('sae103')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 1</span><span class="topic-badge">Transmissions</span></div>
+                    <h3>SAÉ 1.03 — Dispositif de transmission</h3>
+                    <p class="sae-desc">Relevés terrain du signal Wi-Fi et génération de cartes de couverture (Heatmaps).</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+
+                <div class="sae-card target-s1" onclick="openSaeModal('sae104')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 1</span><span class="topic-badge">Web</span></div>
+                    <h3>SAÉ 1.04 — Présence sur Internet</h3>
+                    <p class="sae-desc">Développement d'un CV numérique personnel sous forme de site web statique HTML/CSS.</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+
+                <div class="sae-card target-s1" onclick="openSaeModal('sae105')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 1</span><span class="topic-badge">Scripting</span></div>
+                    <h3>SAÉ 1.05 — Traitement de données</h3>
+                    <p class="sae-desc">Conception d'un outil d'inventaire automatisé pour identifier les fichiers volumineux.</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+
+                <div class="sae-card target-s2" onclick="openSaeModal('sae201')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 2</span><span class="topic-badge">GNS3 / Cisco</span></div>
+                    <h3>SAÉ 2.01 — Réseau pour structure</h3>
+                    <p class="sae-desc">Déploiement et configuration d'une architecture réseau d'entreprise sur GNS3 via CLI Cisco.</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+
+                <div class="sae-card target-s2" onclick="openSaeModal('sae202')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 2</span><span class="topic-badge">IoT / Audio</span></div>
+                    <h3>SAÉ 2.02 — Web Radio ESP32</h3>
+                    <p class="sae-desc">Réalisation d'une webradio embarquée sur ESP32 avec gestion du flux audio et communication MQTT.</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+
+                <div class="sae-card target-s2" onclick="openSaeModal('sae203')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 2</span><span class="topic-badge">Dev / SQL</span></div>
+                    <h3>SAÉ 2.03 — Solution Ludothèque</h3>
+                    <p class="sae-desc">Administration d'une VM Linux, modélisation d'une base MariaDB et intégration d'un backend Django.</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+
+                <div class="sae-card target-s2" onclick="openSaeModal('sae204')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 2</span><span class="topic-badge">Intégration</span></div>
+                    <h3>SAÉ 2.04 — Projet Intégratif S2</h3>
+                    <p class="sae-desc">Projet transversal mêlant routage physique, VoIP, base de données et remontée de capteurs via MQTT.</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+
+                <div class="sae-card target-s2" onclick="openSaeModal('sae205')">
+                    <div class="sae-top"><span class="sem-badge">Semestre 2</span><span class="topic-badge">Portfolio</span></div>
+                    <h3>SAÉ 2.05 — Démarche réflexive</h3>
+                    <p class="sae-desc">Développement de cet e-portfolio pour formaliser et présenter mes apprentissages critiques de première année.</p>
+                    <span class="sae-cta">Détail du projet →</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cv" class="section">
+        <div class="container">
+            <div class="cv-block">
+                <div class="section-label">Curriculum Vitae</div>
+                <h2>Mon Parcours Professionnel</h2>
+                <div>
+                    <p>Passionné par les systèmes et les réseaux, je m'oriente vers la filière ROM. Mes projets pratiques m'ont appris la rigueur technique.</p>
+                </div>
+                <div class="cv-items">
+                    <div class="cv-item"><strong>Formation en cours :</strong> B.U.T. Réseaux et Télécommunications — IUT de Colmar</div>
+                    <div class="cv-item"><strong>Diplôme :</strong> Baccalauréat STI2D ( — Lycée Follereau) </div>
+                    <div class="cv-item"><strong>Compétences techniques :</strong> Cisco CLI (VLAN, Routage inter-VLAN), Linux (VM, MariaDB), Scripting (Python, PowerShell, PyQt5), IoT (C++, ESP32, MQTT)</div>
+                    <div class="cv-item"><strong>Loisirs :</strong>Basket,Musique,Musculation, Jeux vidéo</div>
+                </div>
+                <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="mailto:elfaniocasi@gmail.com" class="btn btn-primary">Me contacter par e-mail</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="saeModal" class="modal-overlay" onclick="closeSaeModal()">
+        <div class="modal-box" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeSaeModal()">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script>
+        const saeData = {
+            sae101: {
+                title: "SAÉ 1.01 — Sensibilisation à la cybersécurité",
+                ce: "CE1.02 | Appliquer les bonnes pratiques de sécurisation",
+                ac: "AC11.02, AC11.05",
+                content: "<h4>Déroulement et réalisations</h4><p>Ce projet m'a permis d'aborder la cybersécurité sous deux angles complémentaires : juridique et technique. En équipe, nous avons mené une recherche approfondie sur le RGPD et ses implications concrètes pour les entreprises, avant d'analyser les mécanismes d'infection et de propagation des logiciels malveillants. Le projet s'est conclu par une présentation orale structurée, accompagnée d'une vidéo de sensibilisation que nous avons entièrement conçue pour illustrer les risques numériques du quotidien.</p>"
+            },
+            sae102: {
+                title: "SAÉ 1.02 — S'initier aux réseaux informatiques",
+                ce: "CE1.01 | Identifier et déployer les solutions réseau adaptées",
+                ac: "AC11.03 | Configurer les fonctions de base du réseau local",
+                content: "<h4>Déroulement et réalisations</h4><p>Première expérience concrète de conception réseau. À l'aide de l'émulateur EVE-NG, j'ai bâti une infrastructure simulée représentant un réseau d'entreprise à taille réduite. L'exercice a consisté à interconnecter des équipements virtuels, à définir un plan d'adressage IP cohérent et à valider la connectivité complète entre les différents nœuds de la topologie.</p>"
+            },
+            sae103: {
+                title: "SAÉ 1.03 — Découvrir un dispositif de transmission",
+                ce: "CE2.02 | Mener une analyse technique structurée et méthodique",
+                ac: "AC12.01 | Mesurer, analyser et commenter les signaux",
+                content: "<h4>Déroulement et réalisations</h4><p>Ce projet consistait à réaliser un audit de couverture sans fil sur un site réel. Mon groupe et moi avons effectué des relevés point par point de la puissance du signal Wi-Fi dans deux bâtiments distincts. Les données collectées ont ensuite été traitées par un logiciel spécialisé pour générer des heatmaps, outils visuels permettant d'identifier les zones de faible réception et d'évaluer l'homogénéité de la couverture réseau.</p>"
+            },
+            sae104: {
+                title: "SAÉ 1.04 — Se présenter sur Internet",
+                ce: "CE3.04 | Sélectionner les environnements et outils de développement adéquats",
+                ac: "AC13.04 | Connaître l'architecture d'un site Web",
+                content: "<h4>Déroulement et réalisations</h4><p>Introduction au développement web front-end. L'enjeu était de construire une présence numérique professionnelle à partir de zéro. En HTML5 sémantique et CSS3, j'ai conçu et codé mon premier site web personnel sous la forme d'un CV interactif. Ce projet m'a donné les bases solides du développement web : structuration du contenu, mise en forme et organisation des fichiers d'un projet statique.</p>"
+            },
+            sae105: {
+                title: "SAÉ 1.05 — Traiter des données",
+                ce: "CE3.02 | Rédiger une documentation claire et exploitable",
+                ac: "AC13.02 | Lire, exécuter, corriger un programme",
+                content: "<h4>Déroulement et réalisations</h4><p>Développement d'un utilitaire d'administration système. L'objectif était de créer un programme capable de parcourir le système de fichiers, de détecter et de classer les fichiers les plus volumineux. J'ai travaillé en PowerShell et en Python pour la logique applicative, et j'ai participé à la réalisation de l'interface graphique avec la bibliothèque PyQt5, ce qui m'a initié aux principes de développement d'applications desktop.</p>"
+            },
+            sae201: {
+                title: "SAÉ 2.01 — Réseau pour une petite structure",
+                ce: "CE1.01, CE1.02, CE1.03",
+                ac: "AC11.03, AC21.01, AC21.02",
+                content: "<h4>Déroulement et réalisations</h4><p>Montée en complexité par rapport à la SAÉ 1.02. Sur GNS3, j'ai déployé une architecture réseau d'entreprise complète et fonctionnelle, en configurant des équipements Cisco en ligne de commande (CLI). Les tâches réalisées comprenaient la création de VLANs pour segmenter le trafic, la mise en place du routage inter-VLAN et l'application de politiques réseau correspondant à un environnement professionnel réel.</p>"
+            },
+            sae202: {
+                title: "SAÉ 2.02 — Web Radio sur système embarqué",
+                ce: "CE2.02, CE2.03",
+                ac: "AC12.01, AC22.01",
+                content: "<h4>Déroulement et réalisations</h4><p>L'un de mes projets les plus complets, combinant électronique et programmation. J'ai assemblé un système embarqué composé d'un microcontrôleur ESP32 couplé à un décodeur audio VS1053, puis développé le firmware en C++ sous Arduino IDE pour gérer la connexion Wi-Fi, le décodage du flux audio et les bibliothèques associées. La partie la plus exigeante a été l'implémentation du protocole MQTT pour permettre le pilotage à distance du dispositif.</p>"
+            },
+            sae203: {
+                title: "SAÉ 2.03 — Solution informatique pour l'entreprise",
+                ce: "CE3.01, CE3.04",
+                ac: "AC23.02, AC23.04",
+                content: "<h4>Déroulement et réalisations</h4><p>Déploiement d'une application de gestion de ludothèque en environnement virtualisé. J'ai pris en charge l'administration de l'infrastructure d'hébergement : installation et configuration d'une VM Linux, puis mise en place de la base de données relationnelle sous MariaDB avec modélisation du schéma. J'ai également contribué à l'intégration du backend de l'application via le framework Python Django.</p>"
+            },
+            sae204: {
+                title: "SAÉ 2.04 — Projet intégratif de S2",
+                ce: "Inter-UE (CE1, CE2, CE3)",
+                ac: "Application transversale des acquis",
+                content: "<h4>Déroulement et réalisations</h4><p>Projet de synthèse mobilisant l'ensemble des compétences accumulées sur les deux semestres. À partir d'équipements physiques, j'ai réalisé la configuration matérielle via PuTTY, raccordé trois postes clients au réseau et intégré une solution de Téléphonie sur IP (VoIP) avec un téléphone physique et des softphones Linphone. En parallèle, j'ai développé une API Django connectée à une base de données, alimentée dynamiquement par des capteurs via le protocole MQTT.</p>"
+            },
+            sae205: {
+                title: "SAÉ 2.05 — Portfolio",
+                ce: "CE3.02 | Rédiger une documentation claire et exploitable",
+                ac: "AC26.06 | Travailler en équipe pour développer ses compétences",
+                content: "<h4>Déroulement et réalisations</h4><p>Exercice de prise de recul sur ma première année de BUT R&T. J'ai conçu et développé intégralement ce site web pour structurer et mettre en valeur mon parcours, mes projets et mes apprentissages critiques. Ce portfolio constitue à la fois une vitrine technique et une démarche réflexive sur les compétences acquises en vue de l'intégration de la filière Cybersécurité.</p>"
+            }
+        };
+
+        function openSaeModal(id) {
+            const data = saeData[id];
+            if (!data) return;
+            document.getElementById('modalBody').innerHTML = `
+                <p class="modal-title">${data.title}</p>
+                <div class="modal-meta">
+                    <div class="modal-meta-row"><strong>Composante Essentielle :</strong> ${data.ce}</div>
+                    <div class="modal-meta-row"><strong>Apprentissages Critiques :</strong> ${data.ac}</div>
+                </div>
+                <div class="modal-body">${data.content}</div>
+            `;
+            document.getElementById('saeModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeSaeModal() {
+            document.getElementById('saeModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function filterSae(semester) {
+            document.querySelectorAll('.tab').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            document.querySelectorAll('.sae-card').forEach(card => {
+                if (semester === 'all') {
+                    card.style.display = 'flex';
+                } else if (semester === 's1' && card.classList.contains('target-s1')) {
+                    card.style.display = 'flex';
+                } else if (semester === 's2' && card.classList.contains('target-s2')) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
